@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09060c">
+  <meta name="description" content="CV Khayla Almira, pelajar Rekayasa Perangkat Lunak dengan fokus Front-End.">
+  <title>CV — Khayla Almira</title>
+  <style>
+    :root { color-scheme: dark; --bg: #09060c; --panel: #120b14; --pink: #ff5ca8; --text: #f8f2f7; --muted: #c1b4c1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px 20px; background: var(--bg); color: var(--text); font: 16px/1.65 "Segoe UI", Arial, sans-serif; }
+    main { width: min(820px, 100%); margin: 0 auto; padding: clamp(24px, 6vw, 58px); border: 1px solid rgba(255, 92, 168, .28); background: var(--panel); box-shadow: 0 0 50px rgba(255, 42, 133, .1); }
+    .cv-back { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 30px; padding: 8px 13px; border: 1px solid rgba(255, 92, 168, .35); color: var(--text); font-size: .88rem; transition: background .2s ease, border-color .2s ease; }
+    .cv-back:hover { border-color: var(--pink); background: rgba(255, 42, 133, .12); }
+    .eyebrow { color: var(--pink); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { margin: 8px 0 0; font-size: clamp(2.4rem, 8vw, 4rem); line-height: 1.08; letter-spacing: -.05em; }
+    .role { margin: 10px 0 28px; color: var(--pink); font-size: 1.1rem; font-weight: 650; }
+    section { margin-top: 30px; }
+    h2 { margin: 0 0 10px; padding-bottom: 7px; border-bottom: 1px solid rgba(255, 92, 168, .3); font-size: 1.05rem; }
+    p { margin: 0; color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+    .skills li { padding: 5px 10px; border: 1px solid rgba(255, 92, 168, .22); color: #f4dce9; font-size: .88rem; }
+    .project-title { margin: 0 0 4px; color: var(--text); font-weight: 700; }
+    a { color: var(--pink); }
+    .print-button { display: block; margin: 28px auto 0; padding: 11px 16px; border: 1px solid var(--pink); background: rgba(255, 42, 133, .1); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+    .print-button:hover { background: rgba(255, 42, 133, .2); }
+    @media print {
+      :root { color-scheme: light; }
+      body { padding: 0; background: #fff; color: #161116; }
+      main { width: 100%; padding: 24px; border: 0; background: #fff; box-shadow: none; }
+      .eyebrow, .role, a { color: #a81b61; }
+      h1, h2, .project-title { color: #161116; }
+      p, .skills li { color: #333; }
+      .skills li { border-color: #ccc; }
+      .print-button, .cv-back { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="cv-back" href="index.html#home"><span aria-hidden="true">&larr;</span> Kembali ke Portofolio</a>
+    <header>
+      <span class="eyebrow">Curriculum Vitae</span>
+      <h1>Khayla Almira</h1>
+      <p class="role">Pelajar RPL &middot; Web Developer Front-End</p>
+    </header>
+
+    <section>
+      <h2>Profil</h2>
+      <p>Pelajar Rekayasa Perangkat Lunak yang tertarik pada pengembangan front-end. Senang merancang pengalaman web yang menarik secara visual, responsif, dan mudah digunakan.</p>
+    </section>
+
+    <section>
+      <h2>Keahlian &amp; Tools</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>Responsive Design</li><li>Figma</li>
+        <li>PowerPoint</li><li>Canva</li><li>GitHub</li><li>XAMPP</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Proyek</h2>
+      <p class="project-title">Website Portofolio</p>
+      <p>Website pribadi untuk memperkenalkan diri, menampilkan keahlian, dan membagikan karya. Dibuat menggunakan HTML, CSS, dan JavaScript.</p>
+    </section>
+
+    <section>
+      <h2>Profil &amp; Kontak</h2>
+      <p>GitHub: <a href="https://github.com/mrraa17">github.com/mrraa17</a></p>
+    </section>
+
+    <button class="print-button" type="button" onclick="window.print()">Cetak / Simpan sebagai PDF</button>
+  </main>
+</body>
+</html>
